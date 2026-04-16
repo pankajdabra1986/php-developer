@@ -2,6 +2,9 @@
 php-developerphp-developerphp-developerphp-developerphp-developer
 
 
+ddd
+
+
 For a 5-year PHP developer interview, expect in-depth questions focusing on OOP, design patterns, security, performance optimization, and framework expertise (Laravel/Symfony). Key topics include SOLID principles, database indexing, SQL injection prevention, PDO, RESTful API design, and scaling applications. 
 YouTube
 YouTube
